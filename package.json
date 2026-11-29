@@ -1,0 +1,29 @@
+{
+  "name": "resumeiq-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ResumeIQ - AI Resume Analyzer & ATS Preparation Platform",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:server": "npm --prefix server run build",
+    "build:client": "npm --prefix client run build",
+    "build": "npm run build:server && npm run build:client",
+    "test:server": "npm --prefix server run test",
+    "test": "npm run test:server"
+  },
+  "keywords": [
+    "resume-analyzer",
+    "ai",
+    "react",
+    "typescript",
+    "nodejs",
+    "express",
+    "mongodb",
+    "full-stack",
+    "gemini-api",
+    "ats"
+  ],
+  "author": "mtsssrinivas",
+  "license": "MIT"
+}
